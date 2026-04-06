@@ -42,11 +42,11 @@ This project processes and analyses GHCN-Daily at scale using PySpark on Azure H
 - **Station coverage:** 26,966 currently active stations; includes GSN, HCN, and CRN sub-networks
 - **NZ temperature trends:** Long-term TMIN and TMAX series reconstructed from stations with records dating back to the mid-1800s
 
-![NZ Temperature Trends](figures/nz_temperature_trends.png)
+![NZ Temperature Trends](figures/nz_station_temperature_trends.png)
 
 - **Global precipitation:** 2024 choropleth mapping average daily rainfall by country
 
-![Global Rainfall Choropleth](figures/global_rainfall_choropleth.png)
+![Global Rainfall Choropleth](figures/global_rainfall_choropleth_2024.png)
 
 ## Data
 
